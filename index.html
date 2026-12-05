@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TecnoFeria FET 2027</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="encabezado">
+    <a class="logo" href="#inicio">TecnoFeria FET</a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">☰</button>
+    <nav id="menu" class="menu" aria-label="Principal">
+      <a href="#inicio">Inicio</a>
+      <a href="#agenda">Agenda</a>
+      <a href="#inscripcion">Inscripción</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <div class="hero-texto">
+        <h1>TecnoFeria FET 2027</h1>
+        <p>Charlas y talleres de ingeniería de software para estudiantes de la Fundación Escuela Tecnológica de Neiva.</p>
+        <p class="datos"><strong>Fecha:</strong> 12 de marzo de 2027, 8:00 a. m. a 5:00 p. m.<br>
+        <strong>Lugar:</strong> Sede principal FET, Neiva, Huila</p>
+        <a class="boton" href="#inscripcion">Inscríbete</a>
+      </div>
+      <img src="img/hero.svg" alt="Ilustración de un portátil con código en pantalla sobre fondo verde claro" width="480" height="320">
+    </section>
+
+    <section id="agenda" class="seccion">
+      <h2>Agenda de charlas</h2>
+      <div id="lista-charlas" class="grid-charlas" aria-live="polite"></div>
+    </section>
+
+    <section id="inscripcion" class="seccion">
+      <h2>Inscripción</h2>
+      <p id="mensaje-exito" class="exito" role="status" hidden></p>
+      <p id="mensaje-error" class="error-general" role="alert" hidden></p>
+      <form id="form-inscripcion" novalidate>
+        <div class="campo">
+          <label for="nombre">Nombre completo</label>
+          <input type="text" id="nombre" name="nombre" required minlength="3" autocomplete="name">
+          <span class="error" id="error-nombre"></span>
+        </div>
+        <div class="campo">
+          <label for="correo">Correo electrónico</label>
+          <input type="email" id="correo" name="correo" required autocomplete="email">
+          <span class="error" id="error-correo"></span>
+        </div>
+        <div class="campo">
+          <label for="programa">Programa académico</label>
+          <select id="programa" name="programa" required>
+            <option value="">Seleccione un programa</option>
+            <option>Técnica profesional en soporte de sistemas informáticos y redes</option>
+            <option>Tecnología en desarrollo de software</option>
+            <option>Ingeniería de software</option>
+            <option>Ingeniería de sistemas</option>
+            <option>Otro</option>
+          </select>
+          <span class="error" id="error-programa"></span>
+        </div>
+        <div class="campo">
+          <label for="charla">Charla de interés</label>
+          <select id="charla" name="charla" required>
+            <option value="">Seleccione una charla</option>
+          </select>
+          <span class="error" id="error-charla"></span>
+        </div>
+        <div class="campo campo-check">
+          <input type="checkbox" id="datos" name="datos" required>
+          <label for="datos">Acepto el tratamiento de mis datos personales</label>
+          <span class="error" id="error-datos"></span>
+        </div>
+        <button type="submit" class="boton" id="btn-enviar">Enviar inscripción</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <p>Contacto: <a href="mailto:jose_gamezto@fet.edu.co">jose_gamezto@fet.edu.co</a> · +57 300 123 4567</p>
+    <p>&copy; 2026 TecnoFeria FET · José Ángel Gámez Toledo</p>
+  </footer>
+</body>
+</html>
