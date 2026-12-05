@@ -1,0 +1,10 @@
+{
+  "charlas": [
+    { "id": "1", "titulo": "Introducción a las pruebas de software", "ponente": "Ing. Laura Pérez", "hora": "9:00 a. m.", "sala": "Auditorio" },
+    { "id": "2", "titulo": "Git y trabajo en equipo", "ponente": "Ing. Carlos Ramírez", "hora": "10:30 a. m.", "sala": "Sala 1" },
+    { "id": "3", "titulo": "APIs REST con Node.js", "ponente": "Ing. Diana Torres", "hora": "1:00 p. m.", "sala": "Sala 2" },
+    { "id": "4", "titulo": "Diseño de interfaces y experiencia de usuario", "ponente": "Ing. Andrés Mejía", "hora": "2:30 p. m.", "sala": "Sala 3" },
+    { "id": "5", "titulo": "Inteligencia artificial para desarrolladores", "ponente": "Ing. Sofía Cárdenas", "hora": "4:00 p. m.", "sala": "Auditorio" }
+  ],
+  "inscripciones": []
+}
